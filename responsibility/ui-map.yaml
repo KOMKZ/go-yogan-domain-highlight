@@ -1,0 +1,10 @@
+domain: highlight
+ui_map:
+  - page_key: highlights.list
+    route: /highlights
+    capabilities:
+      - highlights.list
+  - page_key: highlights.form
+    route: /highlights/new
+    capabilities:
+      - highlights.create

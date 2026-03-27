@@ -1,0 +1,8 @@
+domain: highlight
+capabilities:
+  - key: highlights.create
+    description: create highlight
+  - key: highlights.read
+    description: get highlight detail
+  - key: highlights.list
+    description: list highlights

@@ -1,0 +1,8 @@
+domain: highlight
+invariants:
+  - key: highlights.highlight_code.unique
+    level: hard
+    rule: highlight_code must be unique
+    enforced_by:
+      - db.unique_index.uk_highlights_highlight_code
+      - service.register

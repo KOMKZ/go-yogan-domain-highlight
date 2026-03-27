@@ -1,0 +1,23 @@
+domain: highlight
+pages:
+  - key: highlights.list
+    route: /highlights
+    component: HighlightListPage
+  - key: highlights.form
+    route: /highlights/new
+    component: HighlightFormDrawer
+permissions:
+  - key: highlights.read
+    description: read highlights
+  - key: highlights.write
+    description: write highlights
+fields:
+  - key: highlight_code
+    type: string
+    required: true
+  - key: name
+    type: string
+    required: true
+  - key: status
+    type: string
+    required: true

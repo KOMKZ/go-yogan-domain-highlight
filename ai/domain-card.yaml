@@ -1,0 +1,19 @@
+domain: highlight
+module: github.com/KOMKZ/go-yogan-domain-highlight
+entrypoints:
+  model: model/highlight.go
+  repository: repository/highlight_repository.go
+  service: service/highlight_service.go
+  provider: provider/do/highlight_service_provider.go
+contracts:
+  openapi: contract/openapi.yaml
+  ui_manifest: contract/ui-manifest.yaml
+responsibility:
+  boundary: responsibility/boundary.md
+  capabilities: responsibility/capabilities.yaml
+  invariants: responsibility/invariants.yaml
+  api_map: responsibility/api-map.yaml
+  ui_map: responsibility/ui-map.yaml
+migrations:
+  directory: migrations
+  initial: migrations/20260325152240_create_highlights_table.up.sql

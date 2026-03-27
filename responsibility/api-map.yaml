@@ -1,0 +1,12 @@
+domain: highlight
+api_map:
+  - endpoint: POST /api/highlights
+    capability: highlights.create
+    invariants:
+      - highlights.highlight_code.unique
+  - endpoint: GET /api/highlights/{id}
+    capability: highlights.read
+    invariants: []
+  - endpoint: GET /api/highlights
+    capability: highlights.list
+    invariants: []

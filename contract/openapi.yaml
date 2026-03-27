@@ -1,0 +1,31 @@
+openapi: 3.0.3
+info:
+  title: highlight domain contract
+  version: 0.1.0
+paths:
+  /highlights:
+    get:
+      summary: list highlights
+      tags: [highlight]
+      responses:
+        '200':
+          description: ok
+    post:
+      summary: create highlight
+      tags: [highlight]
+      responses:
+        '200':
+          description: ok
+  /highlights/{id}:
+    get:
+      summary: get highlight by id
+      tags: [highlight]
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: ok
